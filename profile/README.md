@@ -20,7 +20,7 @@ editor + extension ──▶ tunnel-server ◀── tunnel-agent ──▶ VS C
 | Repository | What it is |
 |---|---|
 | [remote-tunnel](https://github.com/remote-tunnel/remote-tunnel) | `tunnel-server` and `tunnel-agent`, in Go |
-| [vscode-remote-tunnel](https://github.com/remote-tunnel/vscode-remote-tunnel) | The editor extension |
+| [vscode-extension](https://github.com/remote-tunnel/vscode-extension) | The editor extension |
 
 - **Self-hosted:** your own server and access tokens; no third-party account involved.
 - **End-to-end encrypted:** the server only relays bytes between editor and agent.
